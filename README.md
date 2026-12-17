@@ -210,7 +210,7 @@ Actualmente busco oportunidades como:
 
 💼 [LinkedIn — Rogério Gomes](https://www.linkedin.com/in/rgds/)
 
-📍 Linares - Jaén - España
+📍 España
 
 ---
 
